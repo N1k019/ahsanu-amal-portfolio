@@ -1,0 +1,243 @@
+/* ==============================
+   AHSANU AMAL - PERSONAL PORTFOLIO
+   Warna utama: hijau UINAM
+================================ */
+:root{
+  --green:#087653;
+  --green-dark:#064b39;
+  --green-light:#dff3eb;
+  --dark:#101916;
+  --text:#5d6863;
+  --white:#fff;
+  --bg:#f7faf8;
+  --shadow:0 15px 45px rgba(6,75,57,.10);
+}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:'Poppins',sans-serif;color:var(--dark);background:#fff;line-height:1.7}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.container{width:min(1120px,90%);margin:auto}
+.header{position:fixed;z-index:1000;top:0;left:0;width:100%;background:rgba(10,18,15,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.navbar{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:23px;font-weight:800;letter-spacing:1px;color:#fff}
+.logo span{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--green);margin-right:5px}
+.nav-links{display:flex;gap:30px;list-style:none}
+.nav-links a{font-size:12px;font-weight:600;color:#d7e2dc;letter-spacing:1px;transition:.25s}
+.nav-links a:hover,.nav-links a.active{color:#65d7ad}
+.menu-toggle{display:none;background:none;border:0;color:#fff;font-size:27px;cursor:pointer}
+.hero{min-height:740px;height:100vh;max-height:900px;position:relative;display:grid;place-items:center;text-align:center;color:#fff;background:linear-gradient(120deg,rgba(4,20,14,.95),rgba(5,54,39,.84)),url('assets/poster-uinam-futsal.webp') center 35%/cover no-repeat;padding:110px 0 80px}
+.hero-overlay{position:absolute;inset:0;background:radial-gradient(circle at 50% 35%,rgba(15,130,89,.22),transparent 45%)}
+.hero-content{position:relative;z-index:1}
+.hero-photo-wrap{position:relative;width:145px;height:145px;margin:0 auto 25px}
+.hero-photo{width:100%;height:100%;object-fit:cover;object-position:center 18%;border-radius:50%;border:5px solid rgba(255,255,255,.9);position:relative;z-index:2;box-shadow:0 8px 35px #0008}
+.photo-ring{position:absolute;inset:-9px;border:2px solid #3bb98b;border-radius:50%;animation:pulse 2.5s infinite}
+@keyframes pulse{50%{transform:scale(1.08);opacity:.35}}
+.eyebrow,.section-kicker{font-size:11px;font-weight:700;letter-spacing:3px;color:#65d7ad}
+.hero h1{font-size:clamp(36px,6vw,62px);font-weight:800;line-height:1.2;margin:10px 0}
+.hero h1 span,.section-heading h2 span{color:#38b887}
+.hero h2{font-size:17px;font-weight:500;color:#e2eee8}
+.hero h2 i{color:#49c99a;font-style:normal;margin:0 7px}
+.hero-desc{max-width:650px;margin:18px auto 28px;color:#d0ddd6;font-size:14px}
+.hero-buttons{display:flex;justify-content:center;gap:13px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 25px;border-radius:4px;font-size:11px;font-weight:700;letter-spacing:1px;cursor:pointer;transition:.25s;border:1px solid var(--green)}
+.btn-primary{background:var(--green);color:#fff}
+.btn-primary:hover{background:#0a9468;transform:translateY(-3px)}
+.btn-outline{border-color:#dcebe3;color:#fff}
+.btn-outline:hover{background:#fff;color:var(--green-dark)}
+.scroll-down{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);font-size:9px;letter-spacing:2px;color:#c5d8ce}
+.scroll-down span{display:block;font-size:20px;color:#65d7ad}
+.section{padding:100px 0}
+.section-heading{text-align:center;margin-bottom:55px}
+.section-kicker{color:var(--green);font-size:10px}
+.section-heading h2{font-size:36px;font-weight:800;margin:4px 0 12px}
+.heading-line{width:55px;height:3px;background:var(--green);margin:0 auto}
+.section-subtitle{color:var(--text);font-size:13px;margin-top:17px}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}
+.about-image{position:relative;max-width:390px;margin:auto;background:var(--green-light);padding:13px;border-radius:8px;box-shadow:var(--shadow)}
+.about-image img{width:100%;height:440px;object-fit:cover;object-position:center 18%;border-radius:5px}
+.image-caption{position:absolute;bottom:26px;left:26px;right:26px;background:rgba(5,54,39,.92);color:white;padding:14px 17px;border-radius:5px}
+.image-caption strong,.image-caption span{display:block}
+.image-caption strong{font-size:14px;letter-spacing:1px}
+.image-caption span{font-size:10px;color:#bcebd8}
+.about-text h3{font-size:27px;margin-bottom:5px}
+.about-lead{color:var(--green);font-weight:600;font-size:13px;margin-bottom:17px}
+.about-text>p:not(.about-lead){color:var(--text);font-size:13px;margin-bottom:13px}
+.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:25px 0}
+.info-grid div{border-left:3px solid var(--green);padding-left:12px}
+.info-grid span,.info-grid strong{display:block}
+.info-grid span{font-size:10px;color:#87928c}
+.info-grid strong{font-size:12px}
+.skills-section{background:var(--bg)}
+.skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.skill-card{background:#fff;padding:28px 22px;border-radius:7px;box-shadow:var(--shadow);transition:.3s}
+.skill-card:hover{transform:translateY(-7px)}
+.skill-icon{width:45px;height:45px;display:grid;place-items:center;background:var(--green-light);color:var(--green);font-size:22px;border-radius:7px;margin-bottom:17px}
+.skill-card h3{font-size:16px;margin-bottom:8px}
+.skill-card p{font-size:11px;color:var(--text);min-height:58px}
+.skill-track{height:5px;background:#e8efeb;border-radius:10px;margin-top:18px;overflow:hidden}
+.skill-track span{display:block;height:100%;background:var(--green);border-radius:10px}
+.note{text-align:center;color:#8b9690;font-size:10px;margin-top:22px}
+.resume-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}
+.resume-title{font-size:20px;margin-bottom:25px}
+.timeline-card{position:relative;margin-left:8px;padding:0 0 28px 25px;border-left:1px solid #c9ddd3}
+.timeline-dot{position:absolute;left:-7px;top:4px;width:13px;height:13px;background:var(--green);border:3px solid #dff3eb;border-radius:50%}
+.timeline-date{font-size:9px;font-weight:700;letter-spacing:1.5px;color:var(--green)}
+.timeline-card h4{font-size:16px;margin:6px 0 0}
+.timeline-card h5{font-size:12px;color:#6f7b74;font-weight:500;margin-bottom:8px}
+.timeline-card p:last-child{font-size:11px;color:var(--text)}
+.services-section{background:var(--bg)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service-card{background:#fff;padding:35px 27px;text-align:center;border-radius:7px;box-shadow:var(--shadow);transition:.3s}
+.service-card:hover{transform:translateY(-7px)}
+.service-card.featured{background:var(--green-dark);color:#fff;transform:translateY(-10px)}
+.service-icon{font-size:32px;margin-bottom:15px}
+.service-card h3{font-size:16px;margin-bottom:10px}
+.service-card p{font-size:11px;color:var(--text)}
+.service-card.featured p{color:#d0e6dc}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:35px}
+.contact-card{text-align:center;padding:24px 12px;background:var(--bg);border-radius:6px}
+.contact-card>span{font-size:25px;color:var(--green)}
+.contact-card h3{font-size:13px;margin:7px 0 2px}
+.contact-card p{font-size:10px;color:var(--text)}
+.contact-form{max-width:760px;margin:auto;display:grid;gap:13px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.contact-form input,.contact-form textarea{width:100%;border:1px solid #e0e9e3;background:#fbfdfb;padding:14px 15px;font:inherit;font-size:12px;outline:none;border-radius:4px}
+.contact-form input:focus,.contact-form textarea:focus{border-color:var(--green)}
+.contact-form textarea{resize:vertical}
+.contact-form button{justify-self:start}
+.form-note{font-size:10px;color:#8b9690}
+.footer{background:#101916;color:#b9c8c0;padding:28px 5%;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.footer .logo{font-size:18px}
+.footer .logo span{width:28px;height:28px;font-size:15px}
+.footer p,.back-top{font-size:10px}
+.back-top{color:#65d7ad}
+@media(max-width:900px){
+ .nav-links{gap:17px}.nav-links a{font-size:10px}
+ .about-grid{gap:35px}.skills-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:650px){
+ .navbar{height:66px}.menu-toggle{display:block}
+ .nav-links{display:none;position:absolute;top:66px;left:0;width:100%;background:#101916;padding:18px 5% 25px;flex-direction:column;gap:16px}
+ .nav-links.show{display:flex}.nav-links a{font-size:12px}
+ .hero{min-height:690px}.hero h2{font-size:14px}.hero-desc{font-size:12px}
+ .section{padding:75px 0}.section-heading{margin-bottom:38px}.section-heading h2{font-size:30px}
+ .about-grid,.resume-grid{grid-template-columns:1fr;gap:35px}
+ .about-image{max-width:330px}.about-image img{height:390px}
+ .about-text h3{font-size:23px}
+ .services-grid,.contact-grid{grid-template-columns:1fr}
+ .service-card.featured{transform:none}
+ .form-row{grid-template-columns:1fr}
+ .footer{justify-content:center;text-align:center;flex-direction:column}
+}
+
+
+/* ===== DARK / BLACK HD THEME UPDATE ===== */
+:root{
+  --green:#16b982;
+  --green-dark:#071d17;
+  --green-light:#102d24;
+  --dark:#f4f8f6;
+  --text:#b6c4bd;
+  --white:#f8fffb;
+  --bg:#080d0b;
+  --shadow:0 18px 55px rgba(0,0,0,.38);
+}
+html{background:#070a09}
+body{background:#080d0b;color:#f4f8f6}
+.header{background:rgba(4,7,6,.94);border-bottom:1px solid rgba(38,210,148,.16)}
+.logo span{box-shadow:0 0 22px rgba(22,185,130,.35)}
+.nav-links a{color:#c6d2cc}
+.nav-links a:hover,.nav-links a.active{color:#38e0a6}
+.hero{
+  background:
+    radial-gradient(ellipse at 50% 28%,rgba(13,133,91,.25),transparent 42%),
+    linear-gradient(115deg,rgba(2,7,5,.97),rgba(3,20,14,.91)),
+    url('assets/poster-uinam-futsal.webp') center 35%/cover no-repeat;
+}
+.hero-overlay{background:linear-gradient(180deg,rgba(0,0,0,.10),rgba(0,0,0,.55))}
+.hero-photo{border-color:#eafff5;box-shadow:0 10px 42px rgba(0,0,0,.65),0 0 26px rgba(22,185,130,.22)}
+.photo-ring{border-color:#16b982}
+.hero h1 span,.section-heading h2 span{color:#27d99a}
+.hero-desc{color:#c0cec7}
+.btn-primary{background:#0da875;border-color:#0da875}
+.btn-primary:hover{background:#16c58a}
+.btn-outline{border-color:#8aa99a;color:#f5fff9}
+.section{background:#080d0b}
+.about-section{background:linear-gradient(180deg,#080d0b,#0b120f)}
+.about-image{background:#10251d;border:1px solid rgba(42,213,151,.2);box-shadow:0 20px 60px rgba(0,0,0,.48)}
+.image-caption{background:rgba(2,18,12,.94);border:1px solid rgba(46,220,158,.18)}
+.about-text h3,.resume-title,.timeline-card h4,.skill-card h3,.service-card h3,.contact-card h3{color:#f3faf6}
+.about-text>p:not(.about-lead){color:#b5c4bc}
+.about-lead{color:#42dca5}
+.info-grid div{border-left-color:#19bd85}
+.info-grid span{color:#8fa198}
+.info-grid strong{color:#e7f3ed}
+.skills-section,.services-section{background:#0d1411}
+.skill-card,.service-card{background:linear-gradient(145deg,#151f1a,#0e1712);border:1px solid rgba(167,205,185,.10);box-shadow:0 15px 45px rgba(0,0,0,.28)}
+.skill-card:hover,.service-card:hover{border-color:rgba(34,211,151,.42);box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.skill-icon{background:#123629;color:#39dda4}
+.skill-card p,.service-card p{color:#aebdb5}
+.skill-track{background:#26352d}
+.skill-track span{background:linear-gradient(90deg,#0b9f70,#42e5ad)}
+.note{color:#82938a}
+.resume-section{background:#080d0b}
+.timeline-card{border-left-color:#284b3b}
+.timeline-dot{background:#19bd85;border-color:#173d2e}
+.timeline-date{color:#40dca5}
+.timeline-card h5{color:#a8b9b0}
+.timeline-card p:last-child{color:#aebdb5}
+.service-card.featured{background:linear-gradient(145deg,#0d684b,#073d2d);border-color:rgba(59,231,166,.28);transform:translateY(-8px)}
+.service-card.featured p{color:#d0eee1}
+.contact-section{background:linear-gradient(180deg,#080d0b,#0d1511)}
+.contact-card{background:#121c17;border:1px solid rgba(174,210,190,.10)}
+.contact-card>span{color:#39dba3}
+.contact-card p{color:#aebdb5}
+.contact-form input,.contact-form textarea{background:#111a15;border-color:#2b3b32;color:#f4fff8}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:#87978e}
+.contact-form input:focus,.contact-form textarea:focus{border-color:#22c990;box-shadow:0 0 0 3px rgba(34,201,144,.10)}
+.form-note{color:#8fa198}
+.footer{background:#030605;border-top:1px solid rgba(44,204,148,.15);color:#aebdb5}
+.back-top{color:#42dca5}
+.section-kicker{color:#3cdda4}
+.heading-line{background:#19bd85;box-shadow:0 0 12px rgba(25,189,133,.35)}
+
+/* Detail visual lebih tajam dan responsif untuk layar ponsel */
+.hero-photo,.about-image img{image-rendering:auto;-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.hero-photo-wrap{filter:drop-shadow(0 10px 25px rgba(0,0,0,.25))}
+@media(max-width:650px){
+  .container{width:min(100% - 34px,520px)}
+  .navbar{height:64px}
+  .nav-links{top:64px;background:rgba(3,8,6,.98);border-top:1px solid rgba(50,210,151,.18)}
+  .nav-links a{padding:5px 0}
+  .hero{min-height:760px;height:auto;padding:115px 0 100px;background-position:center center}
+  .hero-photo-wrap{width:132px;height:132px;margin-bottom:24px}
+  .eyebrow{font-size:9px;letter-spacing:2px}
+  .hero h1{font-size:clamp(34px,10vw,46px)}
+  .hero h2{font-size:13px;line-height:1.8}
+  .hero-desc{font-size:12px;line-height:1.9;padding:0 5px}
+  .hero-buttons{gap:10px}
+  .btn{padding:12px 17px;font-size:10px}
+  .section{padding:72px 0}
+  .section-heading h2{font-size:31px}
+  .about-grid{gap:30px}
+  .about-image{width:min(100%,330px)}
+  .about-image img{height:390px}
+  .info-grid{gap:13px}
+  .info-grid strong{font-size:11px;overflow-wrap:anywhere}
+  .skills-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .skill-card{padding:21px 15px}
+  .skill-card p{font-size:10px;min-height:72px}
+  .resume-grid{gap:25px}
+  .services-grid{gap:14px}
+  .service-card,.service-card.featured{padding:28px 22px;transform:none}
+  .contact-grid{gap:12px}
+  .contact-card{padding:18px 12px}
+  .form-row{grid-template-columns:1fr}
+  .contact-form input,.contact-form textarea{font-size:13px;padding:13px}
+  .footer{gap:10px;padding:25px 15px}
+}
+@media(max-width:360px){
+  .skills-grid{grid-template-columns:1fr}
+  .hero h1{font-size:32px}
+  .hero-buttons .btn{width:100%}
+}
